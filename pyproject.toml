@@ -1,0 +1,14 @@
+[project]
+name = "kiln"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "mojo>=1.4.0.dev0",
+]
+
+[tool.uv]
+prerelease = "allow"
+
+[[tool.uv.index]]
+name = "modular-nightly"
+url = "https://whl.modular.com/nightly/simple/"
